@@ -9,3 +9,5 @@ export type Config = z.infer<typeof envSchema>
 
 export const loadConfig = (env: Record<string, string | undefined>): Config =>
   envSchema.parse(env)
+
+console.log("danger smoke test")
